@@ -61,6 +61,7 @@
 - [Granne  - Graph-based retrieval of approximate nearest neighbors witten in rust ](https://github.com/granne/granne)
 - [Embeddinghub - A database built for machine learning embeddings](https://github.com/featureform/embeddinghub)
 - [Hora - Efficient approximate nearest neighbor search algorithm collections library written in Rust](https://github.com/hora-search/hora)
+- [Orion - Graph-based approximate nearest neighbor search in Rust with adaptive traversal, optional quantization and Python bindings](https://github.com/ChanchunhouZEON/Orion)
 - [Voy - A WASM vector similarity search engine written in Rust](https://github.com/tantaraio/voy)
 - [altor-vec - In-browser HNSW vector search in JavaScript. 54KB WASM, sub-millisecond queries, no server required. npm install altor-vec](https://github.com/altor-lab/altor-vec)
 - [Chroma - The open-source embedding database for building LLM apps in Python or JavaScript with memory](https://github.com/chroma-core/chroma)
