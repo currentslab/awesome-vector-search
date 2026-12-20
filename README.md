@@ -70,6 +70,7 @@
 - [chromem-go - Embeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with optional persistence.](https://github.com/philippgille/chromem-go)
 - [CocoIndex - An open-source ETL framework with realtime incremental processing to keep index fresh](https://github.com/cocoindex-io/cocoindex)
 - [Moss - Sub-10ms semantic search engine for Voice & Conversational AI, built in Rust/WebAssembly for on-device / in-browser retrieval](https://github.com/usemoss/moss)
+- [ChronoWeave - Zero-core-dependency Python vector index library for RAG and agent memory combining semantic similarity, temporal recency, source-group-capped reliability, and corroboration with JSONL WAL persistence and optional FAISS backends](https://github.com/antofallea/ChronoWeave)
 
 ### Cloud Service
 
