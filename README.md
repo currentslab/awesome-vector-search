@@ -24,6 +24,7 @@
 - [Marqo - A semantic search engine which supports tensor search (sequence of vectors)](https://github.com/marqo-ai/marqo)
 - [txtai - Build semantic search applications and workflows](https://github.com/neuml/txtai)
 - [Semantra - A multipurpose tool for semantically searching documents.](https://github.com/freedmand/semantra)
+- [aildb - Search your files by meaning, privately, on your own computer](https://github.com/nighttware/aildb)
 - [SuperDuperDB - Bring AI to your favorite database](https://github.com/SuperDuperDB/superduperdb)
 - [TensorDB - High Performance Vector Database Supporting Heterogeneous Computing](https://www.actionsky.com/tensorDB)
 - [JVector - a pure Java, zero dependency, embedded vector search engine, used by DataStax Astra DB and Apache Cassandra.](https://github.com/jbellis/jvector/)
