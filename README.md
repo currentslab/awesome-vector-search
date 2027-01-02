@@ -82,7 +82,7 @@
 - [SemaDB Cloud - Easy-to-use managed vector database with a RESTful API](https://www.semafind.com/products/semadb)
 - [Relevance AI - Vector Platform From Experimentation To Deployment](https://relevance.ai/vectors/)
 - [Zilliz Cloud - Cloud-native service for Milvus](https://zilliz.com/cloud)
-- [Rivestack - Managed PostgreSQL with pgvector for AI workloads. Built-in SQL editor lets you query your database with natural language (automatically converted to vector embeddings). Free tier includes 2GB storage.](https://rivestack.io)
+- [Rivestack - Managed PostgreSQL with pgvector on single-tenant Hetzner servers in Germany, Finland, the US and Singapore. Point-in-time recovery, optional automatic failover, monthly pricing in euros.](https://rivestack.io)
 
 
 ### Research Papers
